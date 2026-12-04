@@ -1,0 +1,1 @@
+Copia del carácter 58 al 66 del TXT cifrado original. Cuenta desde uno e incluye ambos extremos. Ese fragmento es el flag.
